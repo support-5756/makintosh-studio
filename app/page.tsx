@@ -219,7 +219,7 @@ export default function MakintoshContentStudio() {
                         <div className="flex items-center space-x-2 mb-4">
                           <span className="text-sm font-medium text-gray-700">Optimized for:</span>
                           {content.platforms.map(platformKey => {
-                            const platform = platformIcons[platformKey];
+                            const platform = platformIcons[platformKey as keyof typeof platformIcons];
                             return (
                               <div 
                                 key={platformKey} 
