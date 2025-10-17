@@ -143,7 +143,7 @@ export default function MakintoshContentStudio() {
       {/* Content List */}
       <div className="space-y-4">
         {sampleContent.map(content => {
-          const statusColor = statusColors[content.status];
+          const statusColor = statusColors[content.status as keyof typeof statusColors];
           return (
             <div key={content.id} className="bg-white rounded-2xl shadow-sm border border-gray-200 hover:shadow-md transition-all cursor-pointer overflow-hidden"
               onMouseEnter={(e) => {
